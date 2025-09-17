@@ -1,0 +1,8 @@
+@use 'variables' as v; 
+
+.footer {
+    background-color: v.$color-primary;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
