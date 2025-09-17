@@ -1,0 +1,29 @@
+@use 'variables' as v;  // v es el alias
+
+.header {
+    background-color: v.$color-primary;  // ahora sí funciona
+    color: white;
+    padding: 1rem;
+    text-align: center;
+
+    form {
+        margin-top: 1rem;
+
+        input {
+            padding: 0.5rem;
+            width: 60%;
+            border-radius: 5px 0 0 5px;
+            border: none;
+        }
+
+        button {
+            padding: 0.5rem 1rem;
+            border: none;
+            background-color: v.$color-secondary;
+            color: v.$color-primary;
+            cursor: pointer;
+            border-radius: 0 5px 5px 0;
+            font-weight: bold;
+        }
+    }
+}
